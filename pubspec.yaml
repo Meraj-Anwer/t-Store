@@ -1,0 +1,103 @@
+name: t_store
+description: "T Store"
+
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Core
+  cupertino_icons: ^1.0.8
+  flutter_bloc: ^9.0.0
+  iconsax: ^0.0.8
+  cached_network_image: ^3.4.1
+  capped_progress_indicator: ^0.0.2
+  carousel_slider: ^5.0.0
+  dartz: ^0.10.1
+  dio: ^5.7.0
+  equatable: ^2.0.7
+
+  # Firebase
+  firebase_auth: ^5.3.1
+  firebase_core: ^3.8.0
+  google_sign_in: ^6.2.2
+
+  # UI & Utils
+  flutter_native_splash: ^2.4.1
+  flutter_rating_bar: ^4.0.1
+  get_it: ^8.0.2
+  http: ^1.2.2
+  image_picker: ^1.1.2
+  intl: ^0.19.0
+  logger: ^2.5.0
+  lottie: ^3.2.0
+  readmore: ^3.0.0
+  shared_preferences: ^2.3.2
+  smooth_page_indicator: ^1.2.0
+  url_launcher: ^6.3.1
+  flutter_launcher_icons: ^0.14.1
+  shimmer: ^3.0.0
+  mailer: ^6.1.0
+  geolocator: ^13.0.2
+  flutter_dotenv: ^5.2.1
+  geocoding: ^3.0.0
+  permission_handler: ^11.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/animations/
+    - assets/images/banners/
+    - assets/images/products/
+    - assets/images/reviews/
+    - assets/images/on_boarding_images/
+    - assets/images/content/
+    - assets/icons/categories/
+    - assets/icons/brands/
+    - assets/icons/payment_methods/
+    - assets/images/
+    - assets/logos/
+
+  fonts:
+    - family: Coolvetica
+      fonts:
+        - asset: assets/fonts/coolvetica_regular.otf
+        - asset: assets/fonts/coolvetica_regular_italic.otf
+          style: italic
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Italic.ttf
+          style: italic
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Poppins-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Poppins-BoldItalic.ttf
+          weight: 700
+          style: italic
+        - asset: assets/fonts/Poppins-SemiBoldItalic.ttf
+          weight: 600
+          style: italic
+        - asset: assets/fonts/Poppins-MediumItalic.ttf
+          weight: 500
+          style: italic
+        - asset: assets/fonts/Poppins-Light.ttf
+          weight: 300
+        - asset: assets/fonts/Poppins-LightItalic.ttf
+          weight: 300
+          style: italic

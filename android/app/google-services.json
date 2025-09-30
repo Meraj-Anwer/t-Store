@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1019066905965",
+    "project_id": "laptopharbor-ea06b",
+    "storage_bucket": "laptopharbor-ea06b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1019066905965:android:ad0484d6124232402d5664",
+        "android_client_info": {
+          "package_name": "com.example.t_store"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0wofMJBujL-n2XV4nHySAoQ4iHkTTCPI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
